@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(start \"\" \"c:/Users/ArthurComisso/Documents/residence-giraumont/index.html\")"
+    ]
+  }
+}

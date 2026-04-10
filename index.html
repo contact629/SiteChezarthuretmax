@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChezArthurEtMax — Location de logements pour jeunes actifs autour de Metz</title>
+    <meta name="description" content="Arthur & Max — Location de logements pour jeunes actifs autour de Metz. Résidence de Giraumont (25 logements rénovés) et autres biens disponibles. T1 Confort, T1 Essentiel, F2.">
+    <meta name="theme-color" content="#F5F2EA">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════
+         NAVBAR
+    ═══════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" aria-label="Arthur & Max — Accueil">
+                <img src="assets/images/logo.png" alt="Arthur & Max" class="logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+                <span class="logo-fallback" style="display:none">Arthur & Max</span>
+            </a>
+            <ul class="nav-links" id="nav-links" role="list">
+                <li><a href="#hero" class="nav-link">Accueil</a></li>
+                <li><a href="#logements" class="nav-link">La Résidence</a></li>
+                <li><a href="#equipe" class="nav-link">Qui sommes-nous</a></li>
+                <li><a href="#autres-logements" class="nav-link">Autres logements</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+            </ul>
+            <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- ═══════════════════════════════════════
+             SECTION 1 — HERO
+        ═══════════════════════════════════════ -->
+        <section class="hero" id="hero" aria-label="Bienvenue">
+            <div class="hero-pattern" aria-hidden="true"></div>
+            <div class="hero-geo" aria-hidden="true">
+                <div class="geo-ring geo-ring--1"></div>
+                <div class="geo-ring geo-ring--2"></div>
+                <div class="geo-ring geo-ring--3"></div>
+            </div>
+            <div class="hero-content reveal">
+                <span class="hero-tag">Location immobilière · Giraumont &amp; Metz</span>
+                <h1 class="hero-title">ChezArthurEtMax</h1>
+                <p class="hero-subtitle">Location de logements pour jeunes actifs autour de Metz</p>
+                <p class="hero-accroche">Résidence moderne et sereine à Giraumont — Proche Metz, Nancy et Luxembourg</p>
+                <div class="hero-actions">
+                    <a href="#logements" class="btn btn-primary">Découvrir la résidence</a>
+                    <a href="#autres-logements" class="btn btn-secondary">Autres logements à Metz</a>
+                </div>
+            </div>
+            <div class="hero-scroll" aria-hidden="true"></div>
+        </section>
+
+        <!-- ═══════════════════════════════════════
+             SECTION 2 — STATS
+        ═══════════════════════════════════════ -->
+        <section class="stats" id="stats" aria-label="Chiffres clés">
+            <div class="stats-grid">
+                <div class="stat-item reveal">
+                    <span class="stat-number" data-target="25" aria-label="25 logements rénovés à neuf">0</span>
+                    <span class="stat-unit">logements</span>
+                    <span class="stat-label">rénovés à neuf en 2025</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="stat-number stat-text" aria-label="Metz Nancy Luxembourg">3</span>
+                    <span class="stat-unit">pôles</span>
+                    <span class="stat-label">Proche Metz, Nancy &amp; Luxembourg</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="stat-number stat-text" aria-label="4 services">4</span>
+                    <span class="stat-unit">services</span>
+                    <span class="stat-label">Laverie · Fitness · Parking · WiFi</span>
+                </div>
+                <div class="stat-item reveal">
+                    <span class="stat-number stat-text" aria-label="Environnement calme">∞</span>
+                    <span class="stat-unit">sérénité</span>
+                    <span class="stat-label">Environnement calme et serein</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════
+             SECTION 3 — CONCEPT
+        ═══════════════════════════════════════ -->
+        <section class="concept section-pad" id="concept">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-tag">Ce qui nous distingue</span>
+                    <h2 class="section-title">Pourquoi choisir<br>ChezArthurEtMax&nbsp;?</h2>
+                </header>
+
+                <div class="concept-grid">
+                    <article class="concept-card reveal">
+                        <div class="concept-icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M14 2C9.029 2 5 6.029 5 11c0 7.25 9 15 9 15s9-7.75 9-15c0-4.971-4.029-9-9-9z" stroke="#D1BB9B" stroke-width="1.4"/>
+                                <circle cx="14" cy="11" r="3" stroke="#2E4057" stroke-width="1.4"/>
+                                <path d="M4 24h20" stroke="#D1BB9B" stroke-width="1.4" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Localisation stratégique</h3>
+                        <p>Accès rapide à Metz (env. 20 min), Nancy (env. 1h) et Luxembourg (env. 45 min). Idéal pour les actifs et les frontaliers.</p>
+                    </article>
+                    <article class="concept-card reveal">
+                        <div class="concept-icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="2" y="2" width="24" height="24" rx="4" stroke="#D1BB9B" stroke-width="1.4"/>
+                                <path d="M8 14h4M14 8v4M18 14h2M14 18v2" stroke="#2E4057" stroke-width="1.4" stroke-linecap="round"/>
+                                <circle cx="14" cy="14" r="3" stroke="#2E4057" stroke-width="1.4"/>
+                            </svg>
+                        </div>
+                        <h3>Tout équipé</h3>
+                        <p>Kitchenette, table, chaises, rangements, parquet, salle d'eau — l'essentiel, bien pensé. Tout a été refait à neuf en 2025 pour un emménagement sans compromis.</p>
+                    </article>
+                    <article class="concept-card reveal">
+                        <div class="concept-icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="14" cy="14" r="10" stroke="#D1BB9B" stroke-width="1.4"/>
+                                <path d="M10 14l3 3 6-6" stroke="#2E4057" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Services inclus</h3>
+                        <p>Laverie, espace renforcement musculaire, parking privé et WiFi fibre — sans supplément, pour tous les résidents.</p>
+                    </article>
+                    <article class="concept-card reveal">
+                        <div class="concept-icon" aria-hidden="true">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M14 3C8.477 3 4 7.477 4 13c0 2.9 1.15 5.527 3 7.456V22a1 1 0 001 1h12a1 1 0 001-1v-1.544A9.965 9.965 0 0024 13c0-5.523-4.477-10-10-10z" stroke="#D1BB9B" stroke-width="1.4"/>
+                                <path d="M10 13h8M14 9v8" stroke="#2E4057" stroke-width="1.4" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Cadre de vie serein</h3>
+                        <p>Un environnement calme et verdoyant à Giraumont — la tranquillité sans l'isolement.</p>
+                    </article>
+                </div>
+
+                <blockquote class="concept-quote reveal">
+                    <p><span class="quote-mark" aria-hidden="true">"</span>Vivre sereinement, proche de tout<span class="quote-mark" aria-hidden="true">"</span></p>
+                    <cite>— Arthur &amp; Max</cite>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════
+             SECTION 4 — LOGEMENTS
+        ═══════════════════════════════════════ -->
+        <section class="logements section-pad" id="logements" style="background:var(--white)">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-tag">Notre projet phare · Giraumont 54150</span>
+                    <h2 class="section-title">La Résidence de Giraumont</h2>
+                </header>
+
+                <p class="logements-intro reveal">25 logements entièrement rénovés en 2025 à Giraumont. Kitchenette équipée, parquet, finitions soignées. Tous les services sont inclus : laverie, espace renforcement musculaire, parking, WiFi et espace pique-nique.</p>
+
+                <div class="logements-grid logements-grid--2col" id="logements-grid">
+                    <!-- F1 -->
+                    <article class="logement-card reveal">
+                        <div class="logement-photo"><img src="assets/images/logement-1.JPG" alt="Unité Meublée Type F1" class="logement-img"></div>
+                        <div class="logement-body">
+                            <div class="logement-head">
+                                <span class="logement-badge">Unité Meublée Type F1</span>
+                                <a href="https://www.leboncoin.fr/profile/6f00ecd4-9ae6-4d46-b668-b39fc6f7e5be/offers" target="_blank" rel="noopener noreferrer" class="price-lbc-link">
+                                    Voir le tarif sur LeBonCoin
+                                    <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true" style="margin-left:5px"><path d="M2 6.5h9M7.5 3l3.5 3.5L7.5 10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </a>
+                            </div>
+                            <ul class="logement-features">
+                                <li>Studio fonctionnel et lumineux</li>
+                                <li>Kitchenette équipée (plaques, frigo, rangements)</li>
+                                <li>Salle d'eau moderne</li>
+                                <li>Parquet</li>
+                                <li>Refait à neuf en 2025</li>
+                                <li>Tous services inclus (laverie, fitness, parking, WiFi)</li>
+                            </ul>
+                            <a href="#contact" class="btn btn-primary btn-full">Demander une visite</a>
+                        </div>
+                    </article>
+                    <!-- F2 -->
+                    <article class="logement-card logement-card--featured reveal">
+                        <div class="logement-photo"><img src="assets/images/logements-3.JPG" alt="Unité Meublée Type F2" class="logement-img"></div>
+                        <div class="logement-body">
+                            <div class="logement-head">
+                                <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;">
+                                    <span class="logement-badge">Unité Meublée Type F2</span>
+                                    <span class="badge-featured">Le plus spacieux</span>
+                                </div>
+                                <a href="https://www.leboncoin.fr/profile/6f00ecd4-9ae6-4d46-b668-b39fc6f7e5be/offers" target="_blank" rel="noopener noreferrer" class="price-lbc-link">
+                                    Voir le tarif sur LeBonCoin
+                                    <svg width="13" height="13" viewBox="0 0 13 13" fill="none" aria-hidden="true" style="margin-left:5px"><path d="M2 6.5h9M7.5 3l3.5 3.5L7.5 10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </a>
+                            </div>
+                            <ul class="logement-features">
+                                <li>Studio spacieux et moderne</li>
+                                <li>Kitchenette équipée complète</li>
+                                <li>Salle d'eau moderne</li>
+                                <li>Parquet</li>
+                                <li>Plus d'espace de vie</li>
+                                <li>Refait à neuf en 2025</li>
+                                <li>Tous services inclus (laverie, fitness, parking, WiFi)</li>
+                            </ul>
+                            <a href="#contact" class="btn btn-primary btn-full">Demander une visite</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Encart LBC tarifs -->
+                <div class="loyer-encart reveal">
+                    <div class="loyer-encart-icon" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="9" stroke="#D1BB9B" stroke-width="1.4"/><path d="M11 7v4M11 15h.01" stroke="#2E4057" stroke-width="1.6" stroke-linecap="round"/></svg>
+                    </div>
+                    <div>
+                        <h4>Les tarifs, en toute transparence</h4>
+                        <p>Pour connaître les loyers en cours et les disponibilités à jour, rendez-vous directement sur nos annonces LeBonCoin. Les prix y sont mis à jour en temps réel — pas de surprise, pas d'intermédiaire.</p>
+                        <a href="https://www.leboncoin.fr/profile/6f00ecd4-9ae6-4d46-b668-b39fc6f7e5be/offers" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top:14px;display:inline-flex">Voir les tarifs sur LeBonCoin</a>
+                    </div>
+                </div>
+
+                <!-- Services inclus -->
+                <div class="services-inclus reveal">
+                    <h3 class="services-inclus-title">Services inclus pour tous les résidents</h3>
+                    <div class="services-inclus-grid">
+                        <div class="service-tag-item">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="1" y="3" width="18" height="14" rx="2" stroke="#D1BB9B" stroke-width="1.3"/><circle cx="14" cy="13" r="2.5" stroke="#2E4057" stroke-width="1.2"/><path d="M4 8h8M4 11h5" stroke="#2E4057" stroke-width="1.2" stroke-linecap="round"/></svg>
+                            <div><strong>Laverie</strong><span>Lave-linge &amp; sèche-linge, accès libre</span></div>
+                        </div>
+                        <div class="service-tag-item">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 3l-1.5 3.5H4l3 2.2-1.2 3.8L10 10.5l4.2 2L13 8.7l3-2.2H11.5L10 3z" stroke="#D1BB9B" stroke-width="1.3" stroke-linejoin="round"/><path d="M5 17h10" stroke="#2E4057" stroke-width="1.3" stroke-linecap="round"/></svg>
+                            <div><strong>Espace renforcement musculaire</strong><span>Haltères, machines de musculation, accès libre</span></div>
+                        </div>
+                        <div class="service-tag-item">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="1" y="10" width="18" height="8" rx="2" stroke="#D1BB9B" stroke-width="1.3"/><circle cx="5" cy="14" r="1.5" stroke="#2E4057" stroke-width="1.2"/><circle cx="15" cy="14" r="1.5" stroke="#2E4057" stroke-width="1.2"/><path d="M3 10V7a2 2 0 012-2h10a2 2 0 012 2v3" stroke="#2E4057" stroke-width="1.2"/></svg>
+                            <div><strong>Parking</strong><span>Places dans l'enceinte du bâtiment</span></div>
+                        </div>
+                        <div class="service-tag-item">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="1" y="11" width="18" height="7" rx="2" stroke="#D1BB9B" stroke-width="1.3"/><path d="M5 11V7a2 2 0 012-2h6a2 2 0 012 2v4" stroke="#2E4057" stroke-width="1.2"/><path d="M7 11V8M10 11V7M13 11V8" stroke="#2E4057" stroke-width="1.2" stroke-linecap="round"/></svg>
+                            <div><strong>Espace pique-nique</strong><span>Tables extérieures à l'avant</span></div>
+                        </div>
+                        <div class="service-tag-item">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M2 6c2-2 5-2 8 0s6 2 8 0M2 10c2-2 5-2 8 0s6 2 8 0M2 14c2-2 5-2 8 0s6 2 8 0" stroke="#D1BB9B" stroke-width="1.3" stroke-linecap="round"/><circle cx="10" cy="10" r="2" stroke="#2E4057" stroke-width="1.2"/></svg>
+                            <div><strong>WiFi fibre</strong><span>Connexion haut débit dans toute la résidence</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="leboncoin-block reveal">
+                    <p>Consultez la disponibilité en temps réel</p>
+                    <a href="https://www.leboncoin.fr/profile/6f00ecd4-9ae6-4d46-b668-b39fc6f7e5be/offers" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                        Voir les annonces LeBonCoin
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" style="margin-left:8px;flex-shrink:0">
+                            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <p class="leboncoin-sub">25 logements — Disponibilités mises à jour quotidiennement</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════
+             SECTION — AUTRES LOGEMENTS
+        ═══════════════════════════════════════ -->
+        <section class="autres-logements section-pad" id="autres-logements" style="background:var(--white)">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-tag">Au-delà de Giraumont</span>
+                    <h2 class="section-title">Vous cherchez ailleurs&nbsp;?</h2>
+                </header>
+                <div class="autres-layout">
+                    <div class="autres-text reveal">
+                        <p class="autres-intro">Au-delà de la résidence de Giraumont, nous gérons d'autres logements dans le secteur de Metz. Studios, T1, T2 — contactez-nous pour connaître les disponibilités.</p>
+                        <a href="#contact" class="btn btn-primary">Nous contacter</a>
+                    </div>
+                    <div class="autres-encart reveal">
+                        <div class="autres-encart-icon" aria-hidden="true">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                                <path d="M18 4L4 15v18h10v-9h8v9h10V15L18 4z" stroke="#D1BB9B" stroke-width="1.6" stroke-linejoin="round"/>
+                                <circle cx="28" cy="10" r="5" fill="var(--cream)" stroke="#D1BB9B" stroke-width="1.4"/>
+                                <path d="M26 10l1.5 1.5L30 8.5" stroke="#2E4057" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Secteurs disponibles autour de Metz</h3>
+                        <ul class="secteurs-list">
+                            <li><span class="secteur-dot" aria-hidden="true"></span>Metz Centre</li>
+                            <li><span class="secteur-dot" aria-hidden="true"></span>Borny</li>
+                            <li><span class="secteur-dot" aria-hidden="true"></span>Montigny-lès-Metz</li>
+                            <li><span class="secteur-dot" aria-hidden="true"></span>Woippy</li>
+                            <li><span class="secteur-dot" aria-hidden="true"></span>Sarreguemines</li>
+                            <li><span class="secteur-dot" aria-hidden="true"></span>Et alentours…</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary btn-full" style="margin-top:28px">
+                            Nous contacter
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════
+             SECTION 5 — ARTHUR & MAX
+        ═══════════════════════════════════════ -->
+        <section class="equipe section-pad" id="equipe" style="background:var(--white)">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-tag">Derrière chezarthuretmax.fr</span>
+                    <h2 class="section-title">Arthur &amp; Max</h2>
+                </header>
+
+                <div class="equipe-duo reveal">
+                    <img src="assets/images/arthur-max.jpg" alt="Arthur et Max devant la résidence" class="duo-img">
+                </div>
+
+                <div class="equipe-profiles">
+                    <article class="profile-card reveal">
+                        <div class="profile-avatar profile-avatar--photo">
+                            <img src="assets/images/arthur.jpg" alt="Arthur Comisso" class="avatar-img">
+                            <div class="avatar-ring" aria-hidden="true"></div>
+                        </div>
+                        <h3>Arthur Comisso</h3>
+                        <div class="profile-roles">
+                            <span class="role-tag">AM Group · Président</span>
+                            <span class="role-tag">CPTS · Coordinateur</span>
+                            <span class="role-tag">C3S · Associé</span>
+                            <span class="role-tag">Université de Lorraine</span>
+                        </div>
+                        <p class="profile-bio">Coordinateur CPTS, Président AM Group, Associé C3S et enseignant à l'Université de Lorraine — Arthur apporte une vision stratégique et un ancrage local fort à chaque projet. Passionné par l'immobilier et l'accompagnement des jeunes actifs, il place la qualité de vie au cœur de son engagement.</p>
+                    </article>
+                    <article class="profile-card reveal">
+                        <div class="profile-avatar profile-avatar--photo">
+                            <img src="assets/images/max.jpg" alt="Maxime Lallo" class="avatar-img">
+                            <div class="avatar-ring" aria-hidden="true"></div>
+                        </div>
+                        <h3>Maxime Lallo</h3>
+                        <div class="profile-roles">
+                            <span class="role-tag">AM Group · Associé</span>
+                            <span class="role-tag">Conduite de travaux</span>
+                        </div>
+                        <p class="profile-bio">Associé AM Group et responsable de la conduite de travaux, Maxime est l'expert terrain derrière chaque rénovation. Il supervise tous nos projets immobiliers avec une exigence rare sur les finitions et les délais. <em>(160 kg au développé couché — les murs sont solides)</em></p>
+                    </article>
+                </div>
+
+                <div class="valeurs-encart reveal">
+                    <h3>Nos valeurs</h3>
+                    <div class="valeurs-grid">
+                        <div class="valeur-item">
+                            <span class="valeur-diamond" aria-hidden="true"></span>
+                            <strong>Transparence</strong>
+                            <p>Prix affichés clairement, aucun frais caché, aucune mauvaise surprise.</p>
+                        </div>
+                        <div class="valeur-item">
+                            <span class="valeur-diamond" aria-hidden="true"></span>
+                            <strong>Qualité</strong>
+                            <p>Chaque logement est rénové avec soin avant d'accueillir un locataire.</p>
+                        </div>
+                        <div class="valeur-item">
+                            <span class="valeur-diamond" aria-hidden="true"></span>
+                            <strong>Accompagnement</strong>
+                            <p>On reste disponibles tout au long de votre séjour, de l'entrée à la sortie.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ═══════════════════════════════════════
+             SECTION — LOCALISATION STRATÉGIQUE
+        ═══════════════════════════════════════ -->
+        <section class="localisation section-pad" id="localisation" style="background:var(--white)">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-tag">Localisation stratégique</span>
+                    <h2 class="section-title">Giraumont : calme<br>et proche de tout</h2>
+                </header>
+
+                <p class="localisation-intro reveal">Profitez d'un environnement calme et serein à Giraumont, tout en restant à proximité immédiate des pôles d'activité de la région.</p>
+
+                <div class="poles-grid reveal">
+                    <div class="pole-card">
+                        <span class="pole-emoji" aria-hidden="true">🏙️</span>
+                        <h3>Metz</h3>
+                        <ul>
+                            <li>À une vingtaine de minutes</li>
+                            <li>Accès transports en commun</li>
+                            <li>Centre-ville, gare TGV</li>
+                        </ul>
+                    </div>
+                    <div class="pole-card">
+                        <span class="pole-emoji" aria-hidden="true">🏭</span>
+                        <h3>Thionville</h3>
+                        <ul>
+                            <li>À une demi-heure en voiture</li>
+                            <li>Bassin d'emploi dynamique</li>
+                            <li>Accès rapide depuis Giraumont</li>
+                        </ul>
+                    </div>
+                    <div class="pole-card">
+                        <span class="pole-emoji" aria-hidden="true">🇱🇺</span>
+                        <h3>Luxembourg</h3>
+                        <ul>
+                            <li>À environ 45 minutes</li>
+                            <li>Frontaliers bienvenus</li>
+                            <li>Opportunités professionnelles</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="map-wrapper map-wrapper--full reveal">
+                    <iframe
+                        src="https://maps.google.com/maps?q=49.1692726,5.9140998&output=embed&z=17"
+                        width="100%"
+                        height="100%"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Localisation de la résidence Arthur & Max — 22 bis Avenue Sainte Barbe, 54150 Giraumont">
+                    </iframe>
+                </div>
+                <p class="map-caption reveal">🚗 Parking privé inclus &nbsp;·&nbsp; 🚌 Arrêt de bus à proximité &nbsp;·&nbsp; 🛒 Commerces à 5 min</p>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════
+             SECTION 8 — CONTACT
+        ═══════════════════════════════════════ -->
+        <section class="contact section-pad" id="contact">
+            <div class="container">
+                <header class="section-header reveal">
+                    <span class="section-tag">Nous écrire</span>
+                    <h2 class="section-title">Parlons de votre projet</h2>
+                </header>
+                <div class="contact-simple reveal">
+                    <p class="contact-simple-text">Une question sur un logement ? Écrivez-nous directement, on vous répond rapidement.</p>
+                    <a href="mailto:contact@chezarthuretmax.fr" class="btn btn-primary btn-contact-mail">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                            <rect x="2" y="4" width="16" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M2 7l8 5 8-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        Nous contacter
+                    </a>
+                    <ul class="contact-simple-coords">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M3 3h4l1.5 4-2 1.5a11 11 0 004 4L12 11l4 1.5V16a1 1 0 01-1 1C6.163 17 1 11.837 1 6a1 1 0 011-1h1z" stroke="#D1BB9B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <a href="tel:+33646026464">06 46 02 64 64</a>
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                                <path d="M10 2C6.686 2 4 4.686 4 8c0 5.25 6 10 6 10s6-4.75 6-10c0-3.314-2.686-6-6-6z" stroke="#D1BB9B" stroke-width="1.4"/>
+                                <circle cx="10" cy="8" r="2" stroke="#D1BB9B" stroke-width="1.4"/>
+                            </svg>
+                            <address>22 bis Avenue Sainte Barbe, 54150 Giraumont</address>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ═══════════════════════════════════════
+         FOOTER
+    ═══════════════════════════════════════ -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-inner">
+            <div class="footer-logo">
+                <img src="assets/images/logo.png" alt="Arthur & Max" class="logo-img logo-img--footer" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+                <span class="logo-fallback logo-fallback--footer" style="display:none">Arthur & Max</span>
+            </div>
+            <p class="footer-baseline">ChezArthurEtMax — Location de logements pour jeunes actifs · Giraumont &amp; Metz</p>
+            <nav class="footer-nav" aria-label="Liens de pied de page">
+                <a href="#">Mentions légales</a>
+                <a href="#">CGU</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <p class="footer-copy">© 2026 Arthur &amp; Max — Tous droits réservés · chezarthuretmax.fr</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
